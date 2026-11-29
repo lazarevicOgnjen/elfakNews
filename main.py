@@ -7,7 +7,7 @@ from pages import pagesList
 playwright = sync_playwright().start()
 browser = playwright.chromium.launch(headless=True)
 page = browser.new_page()
-page.set_default_timeout(12000)
+page.set_default_timeout(15000)
 
 # cs log in
 try:
