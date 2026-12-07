@@ -2,7 +2,11 @@ Fizika (I semestar)
 
 OBAVEŠTENJA:
 
-Ispit u decembarskom ispitnom roku polaže se u prostoriji K1.
+Prijava za izlazak na prvi kolokvijum iz fizike (14.12.2026.)
+
+Potrebno je prijaviti se za kolokvijum na preko forme na linku: link
+Forma je aktivna do petka 11.12.2026 do 08h. Na kolokvijumi će biti zadaci iz oblasti do kalorimetrije.
+Za eventualna dodatna pitanja možete kontaktirati predmetne profesore ili asistente.
 
 Studenti sa brojem indeksa 21202-21212 (reupisani studenti) je potrebno da se jave predmetnom asistentu ukoliko su ranije odradili laboratorijske vežbe. 
 
@@ -12,6 +16,7 @@ Laboratorijski praktikum
 
 BLANKETI SA REŠENJIMA IZ PRETHODNIH ROKOVA:
 
+Decembar 2026
 Oktobar 2 2026
 Oktobar 2026
 
