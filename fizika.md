@@ -47,6 +47,7 @@ RAČUNSKE VEŽBE:
 Zadaci za pripremu ispita (PDF)
 
 Primeri rešenih zadataka (PDF)
+Primeri rešenih zadataka – Termodinamika (PDF)
 
 LABORATORIJSKE VEŽBE:
 
