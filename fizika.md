@@ -2,6 +2,18 @@ Fizika (I semestar)
 
 OBAVEŠTENJA:
 
+Rezultati pismenog dela ispita u ispitnom roku Decembar.
+Pregled radova je u sredu, 09.12., u 13 h, u kabinetu 327.
+
+Usmeni deo ispita:
+
+Kod profesora Gorana Ristića:
+Sreda 09.12. od 13h ispred kancelarije 328: 15198-18027
+Četvrtak 10.12. od 9h ispred kancelarije 254: 18329-20553
+
+Kod profesorke Emilije Živanović:
+Petak 11.12. od 10h: 20353, 20781
+
 Prijava za izlazak na prvi kolokvijum iz fizike (14.12.2026.)
 
 Potrebno je prijaviti se za kolokvijum na preko forme na linku: link
