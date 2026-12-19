@@ -17,7 +17,7 @@ def notify(channel_id: str, forum_url: str) -> None:
         headers=headers,
         timeout=10,
         json={
-            "content": "Forum je ažuriran!",
+            "content": "@everyone\nForum je ažuriran!",
             "components": [{
                 "type": 1,
                 "components": [{
