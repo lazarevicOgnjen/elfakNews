@@ -2,33 +2,8 @@ Fizika (I semestar)
 
 OBAVEŠTENJA:
 
-Raspored polaganja prvog kolokvijuma iz fizike (14.12.2026. od 09h) po salama:
-
-A1: 16134-19850
-A2: 19872-20913
-A3: 20915-20976
-A4: 20978-21044
-K3: 21048-21090
-K4: 21092-21151
-K5: 21152-21218
-
-Rezultati pismenog dela ispita u ispitnom roku Decembar.
-Pregled radova je u sredu, 09.12., u 13 h, u kabinetu 327.
-
-Usmeni deo ispita:
-
-Kod profesora Gorana Ristića:
-Sreda 09.12. od 13h ispred kancelarije 328: 15198-18027
-Četvrtak 10.12. od 9h ispred kancelarije 254: 18329-20553
-
-Kod profesorke Emilije Živanović:
-Petak 11.12. od 10h: 20353, 20781
-
-Prijava za izlazak na prvi kolokvijum iz fizike (14.12.2026.)
-
-Potrebno je prijaviti se za kolokvijum na preko forme na linku: link
-Forma je aktivna do petka 11.12.2026 do 08h. Na kolokvijumi će biti zadaci iz oblasti do kalorimetrije.
-Za eventualna dodatna pitanja možete kontaktirati predmetne profesore ili asistente.
+Rezultati prvog kolokvijuma
+Pregled radova je u utorak 22.12. od 15h u kabinetu 327.
 
 Studenti sa brojem indeksa 21202-21212 (reupisani studenti) je potrebno da se jave predmetnom asistentu ukoliko su ranije odradili laboratorijske vežbe. 
 
@@ -38,6 +13,7 @@ Laboratorijski praktikum
 
 BLANKETI SA REŠENJIMA IZ PRETHODNIH ROKOVA:
 
+I kolokvijum 2026
 Decembar 2026
 Oktobar 2 2026
 Oktobar 2026
